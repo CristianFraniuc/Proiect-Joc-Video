@@ -9,4 +9,3 @@ public class Main
         Game paooGame = new Game("PaooGame", 800, 600);
         paooGame.StartGame();
     }
-}
